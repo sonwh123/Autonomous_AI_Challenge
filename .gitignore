@@ -1,0 +1,17 @@
+# Python 캐시 파일
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter 노트북 체크포인트
+.ipynb_checkpoints/
+
+# 학습 결과 및 모델 가중치
+pths/
+result/
+result1/
+result2/
+
+# 데이터셋 (크고 공유 불필요)
+SemanticDataset_final/
+SemanticDatasetTest/
